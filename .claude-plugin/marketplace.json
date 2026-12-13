@@ -1,0 +1,16 @@
+{
+  "name": "herdr-claude-plugin",
+  "owner": {
+    "name": "KusatakeDotDev"
+  },
+  "plugins": [
+    {
+      "name": "herdr",
+      "source": "./",
+      "description": "Herdr の中で起動した Claude Code に、herdr-app と hc の使い方を教える。"
+    }
+  ],
+  "metadata": {
+    "description": "Herdr の中で動く Claude Code 向けのプラグイン。"
+  }
+}
