@@ -8,8 +8,8 @@ Herdr の中で起動した Claude Code に、`herdr-app` と `hc` の使い方�
 ## インストール
 
 ```
-/plugin marketplace add KusatakeDotDev/Herdr-Claude-Plugin
-/plugin install herdr@herdr-claude-plugin
+/plugin marketplace add KusatakeDotDev/Herdr-Claude-Plugins
+/plugin install herdr@herdr-claude-plugins
 ```
 
 ## 必要なもの

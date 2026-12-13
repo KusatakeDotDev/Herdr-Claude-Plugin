@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Herdr の中で起動した Claude Code に、herdr-app と hc の使い方を教える。手引きは入っている Herdr からその場で取り出す。",
   "license": "MIT",
-  "repository": "https://github.com/KusatakeDotDev/Herdr-Claude-Plugin",
+  "repository": "https://github.com/KusatakeDotDev/Herdr-Claude-Plugins",
   "author": {
     "name": "KusatakeDotDev"
   }
